@@ -1,6 +1,6 @@
 <div align="center">
 
-<p align="center"><picture><img src="https://i.ibb.co/v4CfRmhQ/samp-costers-2.png" alt="" width="639"></picture></p>
+<p align="center"><picture><img src="https://s15.gifyu.com/images/bgO07.png" alt="" width="639"></picture></p>
 
 [![Available on CurseForge](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/available/curseforge_vector.svg)](https://www.curseforge.com/minecraft/mc-mods/samp-coasters)
 [![Fabric](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/supported/fabric_vector.svg)](https://fabricmc.net)
